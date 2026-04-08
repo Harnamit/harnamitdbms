@@ -1,1 +1,2 @@
-# harnamitdbms
+# DBMS
+DBMS website for collage 
